@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Creations - Custom Cake Artisan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-pastry {
+            background-color: #fdf8f5;
+        }
+        .text-gold {
+            color: #c5a059;
+        }
+        .bg-gold {
+            background-color: #c5a059;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #fdf8f5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c5a059;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-pastry text-gray-800">
+
+    <!-- Navigasi -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-serif font-bold text-gold">Sweet<span class="text-pink-400">Creations</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-gold transition font-medium">Beranda</a>
+                    <a href="#gallery" class="hover:text-gold transition font-medium">Galeri</a>
+                    <a href="#pricing" class="hover:text-gold transition font-medium">Harga</a>
+                    <a href="#contact" class="bg-gold text-white px-6 py-2 rounded-full hover:bg-opacity-90 transition shadow-md">Pesan Sekarang</a>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bagian Hero -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 text-center lg:text-left mb-12 lg:mb-0">
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                        Wujudkan Imajinasi dalam <span class="text-gold">Satu Gigitan</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-xl mx-auto lg:mx-0">
+                        Kami membuat kue custom premium untuk momen spesial Anda. Dari pernikahan mewah hingga ulang tahun anak yang ceria, setiap detail dibuat dengan cinta.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                        <a href="#contact" class="bg-gold text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-xl transition-all flex items-center justify-center">
+                            Konsultasi Desain <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="#gallery" class="border-2 border-gold text-gold px-8 py-4 rounded-full text-lg font-semibold hover:bg-gold hover:text-white transition-all flex items-center justify-center">
+                            Lihat Katalog
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <div class="relative w-80 h-80 md:w-[500px] md:h-[500px] mx-auto">
+                        <div class="absolute inset-0 bg-pink-200 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                        <img src="https://images.unsplash.com/photo-1535141123063-3bb6150b4a47?auto=format&fit=crop&q=80&w=800" 
+                             alt="Kue Pernikahan Elegan" 
+                             onerror="this.src='https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=800'"
+                             class="rounded-3xl shadow-2xl relative z-10 w-full h-full object-cover border-8 border-white">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Unggulan -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center p-6 card-hover">
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-birthday-cake text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Desain Custom</h3>
+                    <p class="text-gray-600">Bawa desain Anda sendiri atau biarkan desainer kue kami memberikan ide kreatif untuk Anda.</p>
+                </div>
+                <div class="text-center p-6 card-hover">
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Bahan Premium</h3>
+                    <p class="text-gray-600">Hanya menggunakan bahan organik terbaik, cokelat Belgia, dan buah segar pilihan.</p>
+                </div>
+                <div class="text-center p-6 card-hover">
+                    <div class="w-16 h-16 bg-pink-50 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-truck-fast text-gold text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pengiriman Aman</h3>
+                    <p class="text-gray-600">Layanan antar khusus kue dengan penanganan ekstra hati-hati sampai ke depan pintu Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Galeri -->
+    <section id="gallery" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4">Koleksi <span class="text-gold">Terbaik Kami</span></h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Lihat beberapa karya yang telah kami buat untuk pelanggan setia kami.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Gallery Item 1: Kue Cokelat -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-square bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600" 
+                         alt="Kue Cokelat" 
+                         onerror="this.src='https://placehold.co/600x600?text=Kue+Cokelat'"
+                         class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <span class="text-white font-semibold text-lg border-2 border-white px-4 py-2">Kue Cokelat</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 2: Kue Ulang Tahun -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-square bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1535254973040-607b474cb8c2?auto=format&fit=crop&q=80&w=600" 
+                         alt="Kue Ulang Tahun" 
+                         onerror="this.src='https://placehold.co/600x600?text=Kue+Ulang+Tahun'"
+                         class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <span class="text-white font-semibold text-lg border-2 border-white px-4 py-2">Ulang Tahun</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 3: Dessert Box -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-square bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&q=80&w=600" 
+                         alt="Dessert Box" 
+                         onerror="this.src='https://placehold.co/600x600?text=Dessert+Box'"
+                         class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <span class="text-white font-semibold text-lg border-2 border-white px-4 py-2">Dessert Box</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 4: Kue Tingkat -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg aspect-square bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1522661089912-766934845701?auto=format&fit=crop&q=80&w=600" 
+                         alt="Kue Tingkat Mewah" 
+                         onerror="this.src='https://placehold.co/600x600?text=Kue+Tingkat'"
+                         class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <span class="text-white font-semibold text-lg border-2 border-white px-4 py-2">Kue Tingkat</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Harga -->
+    <section id="pricing" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Estimasi Harga</h2>
+                <p class="text-gray-600">Harga final bergantung pada kerumitan desain dan ukuran.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Paket 1 -->
+                <div class="border rounded-3xl p-8 hover:shadow-2xl transition duration-300 bg-pastry/50">
+                    <h3 class="text-2xl font-bold mb-4">Celebration Basic</h3>
+                    <div class="text-4xl font-bold mb-6 text-gold">Rp 250rb<span class="text-base text-gray-400 font-normal">/mulai dari</span></div>
+                    <ul class="space-y-4 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Diameter 16cm</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Simple Buttercream Design</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Lilin & Pisau Plastik</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Greeting Card Custom</li>
+                    </ul>
+                    <button onclick="orderViaWA('Celebration Basic')" class="w-full py-3 rounded-full border-2 border-gold text-gold font-bold hover:bg-gold hover:text-white transition">Pilih Paket</button>
+                </div>
+                <!-- Paket 2 (Best Seller) -->
+                <div class="border-2 border-gold rounded-3xl p-8 shadow-2xl relative bg-white lg:scale-105">
+                    <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gold text-white px-6 py-1 rounded-full text-sm font-bold tracking-widest uppercase">Paling Populer</div>
+                    <h3 class="text-2xl font-bold mb-4">Themed Artisan</h3>
+                    <div class="text-4xl font-bold mb-6 text-gold">Rp 450rb<span class="text-base text-gray-400 font-normal">/mulai dari</span></div>
+                    <ul class="space-y-4 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Diameter 18cm - 20cm</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Fondant 2D/3D Elements</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Custom Character/Theme</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Packaging Eksklusif</li>
+                    </ul>
+                    <button onclick="orderViaWA('Themed Artisan')" class="w-full py-3 rounded-full bg-gold text-white font-bold hover:bg-opacity-90 transition">Pilih Paket</button>
+                </div>
+                <!-- Paket 3 -->
+                <div class="border rounded-3xl p-8 hover:shadow-2xl transition duration-300 bg-pastry/50">
+                    <h3 class="text-2xl font-bold mb-4">Wedding/Tiered</h3>
+                    <div class="text-4xl font-bold mb-6 text-gold">Rp 1.5jt<span class="text-base text-gray-400 font-normal">/mulai dari</span></div>
+                    <ul class="space-y-4 mb-8">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> 2 - 3 Tingkat</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Elaborate Floral/Design</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Tester Rasa (3 Varian)</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i> Pengantaran & Setup Lokasi</li>
+                    </ul>
+                    <button onclick="orderViaWA('Wedding Tiered')" class="w-full py-3 rounded-full border-2 border-gold text-gold font-bold hover:bg-gold hover:text-white transition">Pilih Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimoni -->
+    <section class="py-20 bg-gold text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-12">
+                <i class="fas fa-quote-left text-4xl opacity-50 mb-4"></i>
+                <h2 class="text-4xl font-bold">Apa Kata Mereka?</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm text-left">
+                    <p class="italic mb-6 text-lg">"Kuenya sangat cantik, persis seperti foto referensi yang saya kirimkan. Rasanya juga tidak terlalu manis, pas sekali!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4 overflow-hidden border-2 border-white/50">
+                            <img src="https://i.pravatar.cc/150?u=a" alt="User 1">
+                        </div>
+                        <div>
+                            <p class="font-bold">Andini Putri</p>
+                            <p class="text-sm opacity-75">Ulang Tahun Anak</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/10 p-8 rounded-2xl backdrop-blur-sm text-left">
+                    <p class="italic mb-6 text-lg">"Wedding cake kami menjadi pusat perhatian tamu. Terima kasih SweetCreations sudah mewujudkan impian kami!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-300 rounded-full mr-4 overflow-hidden border-2 border-white/50">
+                            <img src="https://i.pravatar.cc/150?u=b" alt="User 2">
+                        </div>
+                        <div>
+                            <p class="font-bold">Budi & Siska</p>
+                            <p class="text-sm opacity-75">Wedding Anniversary</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulir Kontak / Booking -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-8 lg:p-16 bg-white">
+                    <h2 class="text-3xl font-bold mb-6 font-serif">Konsultasi Gratis</h2>
+                    <p class="text-gray-600 mb-8">Punya ide unik? Ceritakan pada kami, dan kami akan memberikan penawaran terbaik untuk kue impian Anda.</p>
+                    
+                    <form id="cakeForm" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap</label>
+                            <input type="text" id="custName" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition" placeholder="Contoh: Sarah Johnson">
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Tanggal Acara</label>
+                                <input type="date" id="eventDate" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Tipe Acara</label>
+                                <select id="eventType" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition">
+                                    <option>Ulang Tahun</option>
+                                    <option>Pernikahan</option>
+                                    <option>Anniversary</option>
+                                    <option>Lainnya</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Pesan / Detail Desain</label>
+                            <textarea id="details" rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-gold focus:border-transparent outline-none transition" placeholder="Jelaskan tema, warna, atau tulisan yang diinginkan..."></textarea>
+                        </div>
+                        <button type="button" onclick="submitForm()" class="w-full bg-gold text-white font-bold py-4 rounded-xl hover:bg-opacity-90 transition shadow-lg">Kirim via WhatsApp</button>
+                    </form>
+                </div>
+                <div class="md:w-1/2 bg-pastry p-12 flex flex-col justify-center border-l">
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="text-gold font-bold uppercase tracking-widest text-sm mb-2">Kontak Kami</h4>
+                            <p class="text-2xl font-serif">Hubungi Kami Langsung</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center mr-4 text-gold shrink-0">
+                                <i class="fas fa-location-dot"></i>
+                            </div>
+                            <p class="text-gray-600">Jl. Bakeri Indah No. 123, Jakarta Selatan, Indonesia</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center mr-4 text-gold shrink-0">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <p class="text-gray-600">+62 812 3456 7890</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-gold/10 rounded-full flex items-center justify-center mr-4 text-gold shrink-0">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <p class="text-gray-600">Setiap Hari: 08:00 - 20:00 WIB</p>
+                        </div>
+                        <div class="pt-6">
+                            <h4 class="text-gray-800 font-bold mb-4">Ikuti Kami</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition"><i class="fab fa-tiktok"></i></a>
+                                <a href="#" class="w-10 h-10 border border-gray-300 rounded-full flex items-center justify-center hover:bg-gold hover:border-gold hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-2xl font-serif font-bold text-gold mb-6">SweetCreations</p>
+            <div class="flex justify-center space-x-8 mb-8 text-sm opacity-70">
+                <a href="#" class="hover:text-gold transition">Kebijakan Privasi</a>
+                <a href="#" class="hover:text-gold transition">Syarat & Ketentuan</a>
+                <a href="#" class="hover:text-gold transition">FAQ</a>
+            </div>
+            <p class="text-sm opacity-50">&copy; 2024 SweetCreations Custom Cake. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script>
+        function orderViaWA(packageName) {
+            const phoneNumber = "6281234567890";
+            const message = `Halo SweetCreations, saya tertarik untuk memesan paket *${packageName}*. Bisa bantu informasikan ketersediaan slot?`;
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/${phoneNumber}?text=${encodedMessage}`, '_blank');
+        }
+
+        function submitForm() {
+            const name = document.getElementById('custName').value;
+            const date = document.getElementById('eventDate').value;
+            const type = document.getElementById('eventType').value;
+            const details = document.getElementById('details').value;
+            
+            if (!name || !date) {
+                const errorBox = document.createElement('div');
+                errorBox.className = "fixed bottom-5 right-5 bg-red-500 text-white px-6 py-3 rounded-lg shadow-xl z-[100] transition-all";
+                errorBox.innerText = "Mohon lengkapi Nama dan Tanggal Acara.";
+                document.body.appendChild(errorBox);
+                setTimeout(() => errorBox.remove(), 3000);
+                return;
+            }
+
+            const phoneNumber = "6281234567890";
+            const text = `*FORM PEMESANAN KUE CUSTOM*\n\n` +
+                         `*Nama:* ${name}\n` +
+                         `*Tanggal Acara:* ${date}\n` +
+                         `*Tipe Acara:* ${type}\n` +
+                         `*Detail:* ${details}`;
+            
+            const encodedText = encodeURIComponent(text);
+            window.open(`https://wa.me/${phoneNumber}?text=${encodedText}`, '_blank');
+        }
+    </script>
+</body>
+</html>
